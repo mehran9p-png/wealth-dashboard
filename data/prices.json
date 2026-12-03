@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-02T11:10:56Z",
+  "lastUpdated": "2026-12-03T15:15:29Z",
   "fx": {
-    "usdtToman": 301000,
-    "freeUsdToman": 299796,
+    "usdtToman": 303751,
+    "freeUsdToman": 302536,
     "gold18kToman": 17850000,
     "source": "نوبیتکس",
-    "updatedAt": "2026-12-02T11:10:56Z",
+    "updatedAt": "2026-12-03T15:15:29Z",
     "stale": false
   },
   "stocks": {
@@ -13,19 +13,19 @@
       "priceToman": 1091,
       "dailyChangePct": 2.92,
       "source": "TSETMC",
-      "updatedAt": "2026-12-02T11:10:56Z"
+      "updatedAt": "2026-12-03T15:15:29Z"
     },
     "فپنتا": {
       "priceToman": 11104,
       "dailyChangePct": 4.86,
       "source": "TSETMC",
-      "updatedAt": "2026-12-02T11:10:56Z"
+      "updatedAt": "2026-12-03T15:15:29Z"
     },
     "شپدیس": {
       "priceToman": 70,
       "dailyChangePct": 0.14,
       "source": "TSETMC",
-      "updatedAt": "2026-12-02T11:10:56Z"
+      "updatedAt": "2026-12-03T15:15:29Z"
     },
     "کرومیت": {
       "priceToman": 557,
@@ -70,31 +70,31 @@
   },
   "crypto": {
     "BTC": {
-      "priceUsd": 59711.82,
+      "priceUsd": 53267.04,
       "high90dUsd": 70200,
       "ma200Usd": 63400,
       "rsi14": 54.2,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-02T11:10:56Z"
+      "updatedAt": "2026-12-03T15:15:29Z"
     },
     "ETH": {
-      "priceUsd": 1669.62,
+      "priceUsd": 1591.7,
       "high90dUsd": 3420,
       "ma200Usd": 2980,
       "rsi14": 46.8,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-02T11:10:56Z"
+      "updatedAt": "2026-12-03T15:15:29Z"
     },
     "SOL": {
-      "priceUsd": 72.36,
+      "priceUsd": 66.63,
       "high90dUsd": 188.5,
       "ma200Usd": 151.2,
       "rsi14": 51.5,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-02T11:10:56Z"
+      "updatedAt": "2026-12-03T15:15:29Z"
     }
   },
   "sources": {},
