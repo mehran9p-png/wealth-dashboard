@@ -1,31 +1,31 @@
 {
-  "lastUpdated": "2026-12-06T20:50:36Z",
+  "lastUpdated": "2026-12-08T02:28:48Z",
   "fx": {
-    "usdtToman": 300499,
-    "freeUsdToman": 299297,
+    "usdtToman": 299390,
+    "freeUsdToman": 298192,
     "gold18kToman": 17850000,
     "source": "والکس",
-    "updatedAt": "2026-12-06T20:50:36Z",
+    "updatedAt": "2026-12-08T02:28:48Z",
     "stale": false
   },
   "stocks": {
     "وفیروزه": {
-      "priceToman": 1086,
-      "dailyChangePct": -1.09,
+      "priceToman": 1114,
+      "dailyChangePct": 2.96,
       "source": "TSETMC",
-      "updatedAt": "2026-12-06T20:50:36Z"
+      "updatedAt": "2026-12-08T02:28:48Z"
     },
     "فپنتا": {
-      "priceToman": 11348,
-      "dailyChangePct": 1.39,
+      "priceToman": 11560,
+      "dailyChangePct": 2.96,
       "source": "TSETMC",
-      "updatedAt": "2026-12-06T20:50:36Z"
+      "updatedAt": "2026-12-08T02:28:48Z"
     },
     "شپدیس": {
       "priceToman": 80,
-      "dailyChangePct": 14.88,
+      "dailyChangePct": -1.11,
       "source": "TSETMC",
-      "updatedAt": "2026-12-06T20:50:36Z"
+      "updatedAt": "2026-12-08T02:28:48Z"
     },
     "کرومیت": {
       "priceToman": 557,
@@ -70,31 +70,31 @@
   },
   "crypto": {
     "BTC": {
-      "priceUsd": 46666.19,
+      "priceUsd": 47242.15,
       "high90dUsd": 70200,
       "ma200Usd": 63400,
       "rsi14": 54.2,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-06T20:50:36Z"
+      "updatedAt": "2026-12-08T02:28:48Z"
     },
     "ETH": {
-      "priceUsd": 1450.94,
+      "priceUsd": 1439.63,
       "high90dUsd": 3420,
       "ma200Usd": 2980,
       "rsi14": 46.8,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-06T20:50:36Z"
+      "updatedAt": "2026-12-08T02:28:48Z"
     },
     "SOL": {
-      "priceUsd": 62.05,
+      "priceUsd": 59.66,
       "high90dUsd": 188.5,
       "ma200Usd": 151.2,
       "rsi14": 51.5,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-06T20:50:36Z"
+      "updatedAt": "2026-12-08T02:28:48Z"
     }
   },
   "sources": {},
