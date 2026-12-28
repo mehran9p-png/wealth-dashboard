@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-27T18:12:00Z",
+  "lastUpdated": "2026-12-28T22:53:33Z",
   "fx": {
-    "usdtToman": 290400,
-    "freeUsdToman": 289238,
+    "usdtToman": 295245,
+    "freeUsdToman": 294064,
     "gold18kToman": 17850000,
-    "source": "نوبیتکس",
-    "updatedAt": "2026-12-27T18:12:00Z",
+    "source": "والکس",
+    "updatedAt": "2026-12-28T22:53:33Z",
     "stale": false
   },
   "stocks": {
@@ -70,31 +70,31 @@
   },
   "crypto": {
     "BTC": {
-      "priceUsd": 50198.0,
+      "priceUsd": 48591.44,
       "high90dUsd": 70200,
       "ma200Usd": 63400,
       "rsi14": 54.2,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-27T18:12:00Z"
+      "updatedAt": "2026-12-28T22:53:33Z"
     },
     "ETH": {
-      "priceUsd": 1609.29,
+      "priceUsd": 1558.18,
       "high90dUsd": 3420,
       "ma200Usd": 2980,
       "rsi14": 46.8,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-27T18:12:00Z"
+      "updatedAt": "2026-12-28T22:53:33Z"
     },
     "SOL": {
-      "priceUsd": 61.14,
+      "priceUsd": 59.51,
       "high90dUsd": 188.5,
       "ma200Usd": 151.2,
       "rsi14": 51.5,
       "stale": false,
       "source": "Coinbase",
-      "updatedAt": "2026-12-27T18:12:00Z"
+      "updatedAt": "2026-12-28T22:53:33Z"
     }
   },
   "sources": {},
